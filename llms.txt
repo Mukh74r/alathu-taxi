@@ -1,0 +1,17 @@
+# White Rose Taxi
+
+> White Rose Taxi (also known as White Rose Holidays) provides taxi car and Tempo Traveller services from Alathur, Kerala, India.
+
+White Rose Taxi is based at the taxi stand in Alathur, Kerala 678541. Services listed by the business include local rides, airport transfers, outstation journeys, family holidays, and group tours. Call or WhatsApp to check availability and arrange a trip.
+
+## Contact
+
+- Phone: +91 98470 01069
+- Address: Taxi stand, Alathur, Kerala 678541, India
+- Google Maps: https://maps.app.goo.gl/8xtjg4EK6ANjkjwJ8
+- Google Maps photos and listing: https://www.google.com/maps/place/Alathur+taxi/@10.6454319,76.5458324,3a,75y,90t/data=!3m8!1e2!3m6!1sCIABIhCgvYVTI7ZbcMG0eR98NtTM!2e10!3e12!6shttps:%2F%2Flh3.googleusercontent.com%2Fgps-cs-s%2FANWiy9RCn4xZcqkFeg2myw6E4YeORq0m_QTBcSRr_TollG9TgL-DUQcp-pEF2nhk67C4lKO9wFqrizagp3Jv_E1JQFy87KBLQNbNCDC7FzKJqoyF_FdD4OC_l0F-P2t-4XxDe7QeC6l0M7nbs33k%3Dw203-h360-k-no!7i900!8i1600!4m23!1m15!4m14!1m6!1m2!1s0x3ba80b17c3a2ba6b:0x8612eab96c7459e!2sAlathur+taxi,+taxi+stand,+Alathur,+Keralam+678541!2m2!1d76.5458462!2d10.6453971!1m6!1m2!1s0x3ba80b17c3a2ba6b:0x8612eab96c7459e!2sAlathur+taxi,+taxi+stand,+Alathur,+Keralam+678541!2m2!1d76.5458462!2d10.6453971!3m6!1s0x3ba80b17c3a2ba6b:0x8612eab96c7459e!8m2!3d10.6453971!4d76.5458462!10e5!16s%2Fg%2F11p2w206cg
+
+## Website
+
+- English and Malayalam: https://mukh74r.github.io/alathu-taxi/
+- Sitemap: https://mukh74r.github.io/alathu-taxi/sitemap.xml
