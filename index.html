@@ -124,10 +124,8 @@
         document.querySelector('meta[name="description"]').content = isMalayalam ? 'ആലത്തൂരിൽ ലോക്കൽ ടാക്സി, എയർപോർട്ട് ട്രാൻസ്ഫർ, ഔട്ട്സ്റ്റേഷൻ യാത്രകൾക്കും ടെമ്പോ ട്രാവലറിനും വൈറ്റ് റോസ് ടാക്സിയെ വിളിക്കൂ. ഫോൺ: 098470 01069.' : 'Book White Rose Taxi in Alathur, Kerala for local taxi rides, airport transfers, outstation journeys and Tempo Traveller trips. Call 098470 01069.';
         try { localStorage.setItem('whiteRoseLanguage', isMalayalam ? 'ml' : 'en'); } catch (_) {}
       }
-      toggleButtons.forEach((button) => button.addEventListener('click', () => setLanguage(document.documentElement.lang === 'ml' ? 'en' : 'ml')));
-      let savedLanguage = 'en';
-      try { savedLanguage = localStorage.getItem('whiteRoseLanguage') || 'en'; } catch (_) {}
-      setLanguage(savedLanguage);
+      toggleButtons.forEach((button) => button.addEventListener('click', () => setLanguage(document.body.classList.contains('is-ml') ? 'en' : 'ml')));
+      setLanguage('en');
     })();
   </script>
 </body>
